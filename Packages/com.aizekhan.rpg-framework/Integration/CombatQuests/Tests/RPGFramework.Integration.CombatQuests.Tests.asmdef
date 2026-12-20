@@ -10,7 +10,8 @@
         "RPGFramework.Logging.Runtime",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Serialization.Runtime"
     ],
     "includePlatforms": [
         "Editor"

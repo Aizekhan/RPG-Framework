@@ -5,7 +5,8 @@
         "RPGFramework.DeltaCompression.Runtime",
         "RPGFramework.Serialization.Runtime",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.ECS.Runtime"
     ],
     "includePlatforms": [
         "Editor"

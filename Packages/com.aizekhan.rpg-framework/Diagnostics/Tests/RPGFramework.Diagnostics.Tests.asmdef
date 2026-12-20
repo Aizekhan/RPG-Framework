@@ -14,7 +14,9 @@
         "RPGFramework.Timers.Runtime",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Dice.Runtime",
+        "RPGFramework.ECS.Runtime"
     ],
     "includePlatforms": [
         "Editor"

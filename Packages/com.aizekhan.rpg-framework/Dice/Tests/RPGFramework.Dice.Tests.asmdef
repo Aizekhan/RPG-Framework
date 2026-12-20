@@ -12,7 +12,10 @@
         "RPGFramework.Bootstrap.Runtime",
         "RPGFramework.DI.Runtime",
         "RPGFramework.Core.Runtime",
-        "UniTask"
+        "UniTask",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Systems.Runtime",
+        "RPGFramework.Timers.Runtime"
     ],
     "includePlatforms": [
         "Editor"

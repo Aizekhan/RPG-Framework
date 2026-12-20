@@ -12,7 +12,10 @@
         "RPGFramework.Logging.Runtime",
         "RPGFramework.Persistence.Runtime",
         "RPGFramework.Systems.Runtime",
-        "UniTask"
+        "UniTask",
+        "RPGFramework.Dice.Runtime",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Timers.Runtime"
     ],
     "includePlatforms": [
         "Editor"

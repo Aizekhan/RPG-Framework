@@ -9,7 +9,8 @@
         "UnityEditor.TestRunner",
         "RPGFramework.Core.Runtime",
         "RPGFramework.ECS.Runtime",
-        "RPGFramework.Persistence.Runtime"
+        "RPGFramework.Persistence.Runtime",
+        "RPGFramework.DI.Runtime"
     ],
     "includePlatforms": [
         "Editor"

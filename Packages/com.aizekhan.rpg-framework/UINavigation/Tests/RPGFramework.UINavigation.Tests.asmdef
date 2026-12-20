@@ -11,7 +11,9 @@
         "RPGFramework.Scenes.Runtime",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime"
     ],
     "includePlatforms": [
         "Editor"

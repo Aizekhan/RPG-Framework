@@ -5,7 +5,8 @@
         "RPGFramework.Tools.FactionEditor.Runtime",
         "RPGFramework.Factions.Runtime",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.ECS.Runtime"
     ],
     "includePlatforms": [
         "Editor"

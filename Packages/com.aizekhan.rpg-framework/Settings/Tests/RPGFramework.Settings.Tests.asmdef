@@ -14,7 +14,22 @@
         "RPGFramework.Bootstrap.Runtime",
         "RPGFramework.DI.Runtime",
         "RPGFramework.Core.Runtime",
-        "UniTask"
+        "UniTask",
+        "RPGFramework.AssetManagement.Runtime",
+        "RPGFramework.Characters.Runtime",
+        "RPGFramework.Dice.Runtime",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Inventory.Runtime",
+        "RPGFramework.Items.Runtime",
+        "RPGFramework.Loot.Runtime",
+        "RPGFramework.Quests.Runtime",
+        "RPGFramework.Scenes.Runtime",
+        "RPGFramework.Serialization.Runtime",
+        "RPGFramework.Stats.Runtime",
+        "RPGFramework.Systems.Runtime",
+        "RPGFramework.Timers.Runtime",
+        "RPGFramework.UINavigation.Runtime",
+        "RPGFramework.UINavigation.Unity"
     ],
     "includePlatforms": [
         "Editor"

@@ -4,11 +4,13 @@
     "references": [
         "RPGFramework.Items.Runtime",
         "RPGFramework.Stats.Runtime",
+        "RPGFramework.ECS.Runtime",
         "RPGFramework.Events.Runtime",
         "RPGFramework.Logging.Runtime",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Serialization.Runtime"
     ],
     "includePlatforms": [
         "Editor"

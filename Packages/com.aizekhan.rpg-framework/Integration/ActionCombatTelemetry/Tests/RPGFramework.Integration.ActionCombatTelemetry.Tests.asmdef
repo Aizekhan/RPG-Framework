@@ -10,7 +10,9 @@
         "RPGFramework.Combat.Runtime",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Serialization.Runtime"
     ],
     "includePlatforms": [
         "Editor"

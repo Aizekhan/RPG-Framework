@@ -27,7 +27,7 @@ namespace RPGFramework.ActionRpg.Editor
             var preview = AssetPreview.GetAssetPreview(character.Prefab);
             if (preview != null)
                 GUILayout.Label(preview, GUILayout.Width(128), GUILayout.Height(128));
-            else if (AssetPreview.IsLoadingAssetPreview(character.Prefab.GetInstanceID()))
+            else if (AssetPreview.IsLoadingAssetPreview(character.Prefab.GetEntityId()))
                 Repaint();
 
             var missing = new System.Collections.Generic.List<string>();
