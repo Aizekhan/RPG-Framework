@@ -48,7 +48,7 @@ namespace ReferenceGame.PlayTests
 #else
             Assert.Ignore("Loads the scene by path; Editor only");
 #endif
-            _host = Object.FindFirstObjectByType<GoblinValleyHost>();
+            _host = Object.FindAnyObjectByType<GoblinValleyHost>();
             Assert.That(_host, Is.Not.Null);
             var world = _host.World;
             Assert.That(world, Is.Not.Null, "the game failed to start");

@@ -243,7 +243,7 @@ namespace ReferenceGame.Editor
             }
             BuildEnvironment();
 
-            var camera = Camera.main != null ? Camera.main : Object.FindFirstObjectByType<Camera>();
+            var camera = Camera.main != null ? Camera.main : Object.FindAnyObjectByType<Camera>();
             if (camera == null)
             {
                 camera = new GameObject("Main Camera", typeof(Camera), typeof(AudioListener)).GetComponent<Camera>();
@@ -259,7 +259,7 @@ namespace ReferenceGame.Editor
             follow.Offset = offset;
             EditorUtility.SetDirty(follow);
 
-            var sun = Object.FindFirstObjectByType<Light>();
+            var sun = Object.FindAnyObjectByType<Light>();
             if (sun != null)
             {
                 sun.type = LightType.Directional;
@@ -273,7 +273,7 @@ namespace ReferenceGame.Editor
             RenderSettings.ambientEquatorColor = new Color(0.45f, 0.5f, 0.42f);
             RenderSettings.ambientGroundColor = new Color(0.25f, 0.24f, 0.2f);
 
-            var host = Object.FindFirstObjectByType<GoblinValleyHost>();
+            var host = Object.FindAnyObjectByType<GoblinValleyHost>();
             if (host == null)
                 host = new GameObject("GoblinValleyHost").AddComponent<GoblinValleyHost>();
             var serialized = new SerializedObject(host);

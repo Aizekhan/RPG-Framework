@@ -126,7 +126,7 @@ namespace RPGFramework.ActionRpg.PlayTests
             Assert.That(_hub.isLoaded, Is.False, "the hub is gone");
             Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("Run"));
             Assert.That(_host.ScenesChanged, Is.EqualTo(new[] { "Run" }));
-            Assert.That(Object.FindObjectsByType<ActionRpgHost>(FindObjectsSortMode.None), Has.Length.EqualTo(2),
+            Assert.That(Object.FindObjectsByType<ActionRpgHost>(), Has.Length.EqualTo(2),
                 "the run scene's own host stepped aside for the two games already running");
             Assert.That(_host.World, Is.SameAs(world), "the same game goes on");
             Assert.That(player != null && friendOnHost != null, Is.True, "the characters came along");

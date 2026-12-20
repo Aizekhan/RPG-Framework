@@ -48,7 +48,7 @@ namespace RPGFramework.DI
             // Attempt automatic injection if enabled
             if (AutoInjectInAwake && !_injectionPerformed)
             {
-                var injector = FindFirstObjectByType<LazyDependencyInjector>();
+                var injector = FindAnyObjectByType<LazyDependencyInjector>();
                 if (injector != null)
                 {
                     BeforeInjection();

@@ -75,7 +75,7 @@ namespace RPGFramework.DI
                 return;
             }
 
-            var monoBehaviours = FindObjectsByType<LazyMonoBehaviour>(FindObjectsSortMode.None);
+            var monoBehaviours = FindObjectsByType<LazyMonoBehaviour>();
             int injectedCount = 0;
 
             foreach (var component in monoBehaviours)
