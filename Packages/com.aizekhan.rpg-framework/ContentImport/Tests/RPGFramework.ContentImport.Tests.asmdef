@@ -9,7 +9,13 @@
         "RPGFramework.Tools.QuestEditor.Runtime",
         "RPGFramework.Tools.DialogueEditor.Runtime",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Events.Runtime",
+        "RPGFramework.Logging.Runtime",
+        "RPGFramework.Persistence.Runtime"
     ],
     "includePlatforms": [
         "Editor"

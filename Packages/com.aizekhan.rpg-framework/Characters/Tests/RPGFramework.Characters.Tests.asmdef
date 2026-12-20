@@ -6,7 +6,12 @@
         "RPGFramework.Characters.TestSupport",
         "RPGFramework.Stats.Runtime",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Logging.Runtime",
+        "RPGFramework.Serialization.Runtime"
     ],
     "includePlatforms": [
         "Editor"

@@ -14,7 +14,15 @@
         "RPGFramework.Logging.Runtime",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.AssetManagement.Runtime",
+        "RPGFramework.Characters.Runtime",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime",
+        "RPGFramework.Inventory.Runtime",
+        "RPGFramework.Loot.Runtime",
+        "RPGFramework.Quests.Runtime",
+        "RPGFramework.Scenes.Runtime"
     ],
     "includePlatforms": [
         "Editor"

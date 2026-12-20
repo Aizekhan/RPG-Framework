@@ -19,7 +19,15 @@
         "RPGFramework.Interaction.Runtime",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Combat.Runtime",
+        "RPGFramework.Dice.Runtime",
+        "RPGFramework.Integration.CombatQuests.Runtime",
+        "RPGFramework.Integration.StatusEffectsStats.Runtime",
+        "RPGFramework.Items.Runtime",
+        "RPGFramework.Loot.Runtime",
+        "RPGFramework.Progression.Runtime",
+        "RPGFramework.Quests.Runtime"
     ],
     "includePlatforms": [
         "Editor"

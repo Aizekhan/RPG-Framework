@@ -4,7 +4,9 @@
     "references": [
         "RPGFramework.Loot.Runtime",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Events.Runtime",
+        "RPGFramework.Logging.Runtime"
     ],
     "includePlatforms": [
         "Editor"

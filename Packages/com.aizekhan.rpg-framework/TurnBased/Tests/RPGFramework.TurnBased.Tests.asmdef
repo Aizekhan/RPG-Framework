@@ -32,7 +32,19 @@
         "UnityEngine.UI",
         "UniTask",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.AssetManagement.Runtime",
+        "RPGFramework.Bootstrap.Unity",
+        "RPGFramework.Characters.Runtime",
+        "RPGFramework.Dice.Runtime",
+        "RPGFramework.Integration.CombatQuests.Runtime",
+        "RPGFramework.Integration.StatusEffectsStats.Runtime",
+        "RPGFramework.Interaction.Runtime",
+        "RPGFramework.Logging.Unity",
+        "RPGFramework.Scenes.Runtime",
+        "RPGFramework.Serialization.Runtime",
+        "RPGFramework.Timers.Runtime",
+        "RPGFramework.Trading.Runtime"
     ],
     "includePlatforms": [
         "Editor"

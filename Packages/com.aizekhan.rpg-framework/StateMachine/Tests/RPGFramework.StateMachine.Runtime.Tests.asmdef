@@ -6,7 +6,9 @@
         "UniTask",
         "RPGFramework.Logging.Runtime",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime"
     ],
     "includePlatforms": [
         "Editor"
